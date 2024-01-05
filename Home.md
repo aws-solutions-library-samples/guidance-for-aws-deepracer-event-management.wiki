@@ -6,7 +6,7 @@
 
 Ideas and thoughts that haven't yet made it into issues or aren't formed enough to make it on to the [roadmap](roadmap) ....
 
-#### [ROS bag analysis](thoughts-ros-bag-analysis)
+#### [ROS bag analysis](ros-bag-analysis)
 #### [Bracket racing](bracket-racing)
 #### AWS IOT Greengrass (would allow [Amazon CloudWatch](https://docs.aws.amazon.com/greengrass/v2/developerguide/cloudwatch-metrics-component.html) & [AWS SSM](https://docs.aws.amazon.com/greengrass/v2/developerguide/systems-manager-agent-component.html) to be installed)
 #### Amazon CloudWatch
