@@ -6,4 +6,4 @@
 
 Ideas and thoughts that haven't yet made it into issues....
 
-* [ROS bag analysis](thoughts/ros-bag-analysis)
+#### [ROS bag analysis](thoughts/ros-bag-analysis)
