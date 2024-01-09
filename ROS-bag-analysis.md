@@ -70,3 +70,11 @@ End
 1. Grab the ROS bag from the car
 1. Remove the ROS bag from the car (save storage space)
 1. Send to analyse lambda (DREM needs to know the model raced)
+
+Notes
+1. Add to the table of races the car(s) that were used in that race (in case of car failure)
+1. At the end of the run generate a pre-signed key to upload the ROS Bag to from the car (SSM)
+1. If there is trackside failure we need to allow for a physical car swap
+1. Start / Stop in the race if the car is "running away" so would still be part of the same ROS bag (15 second window TBC)
+1. Should it be an optional thing ?
+1. Can only run on hacked cars ;-)
