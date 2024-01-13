@@ -56,6 +56,7 @@ ListModels
       "WasImported":false,
       "WasMigrated":false
     }
-  ]
+  ],
+  "NextToken":"<next token>"
 }
 ```
