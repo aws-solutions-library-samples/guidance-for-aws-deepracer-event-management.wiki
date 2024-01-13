@@ -4,6 +4,12 @@ This will mean that racers won’t need to create an account in DREM prior to ra
 
 The required information can be accessed through a single API call
 
+### EndPoint
+
+```
+ListModels
+```
+
 ### Request
 
 ```json
