@@ -8,7 +8,7 @@ Ideas and thoughts that haven't yet made it into issues or aren't formed enough 
 
 #### [ROS bag analysis](ros-bag-analysis)
 #### [Bracket racing](bracket-racing)
-#### AWS IOT Greengrass (would allow [Amazon CloudWatch](https://docs.aws.amazon.com/greengrass/v2/developerguide/cloudwatch-metrics-component.html) & [AWS SSM](https://docs.aws.amazon.com/greengrass/v2/developerguide/systems-manager-agent-component.html) to be installed)
-#### Amazon CloudWatch
-#### AWS SSM Documents to keep make DREM modifications to the cars (rather than [car_activation.sh](https://github.com/aws-solutions-library-samples/guidance-for-aws-deepracer-event-management/blob/main/website/public/car_activation.sh))
+#### [AWS IOT Greengrass](aws-iot-greengrass) (would allow [Amazon CloudWatch](https://docs.aws.amazon.com/greengrass/v2/developerguide/cloudwatch-metrics-component.html) & [AWS SSM](https://docs.aws.amazon.com/greengrass/v2/developerguide/systems-manager-agent-component.html) to be installed)
+#### [Amazon CloudWatch)[amazon-cloudwatch]
+#### [AWS SSM Documents](aws-ssm-documents) to keep making DREM modifications to the cars (rather than [car_activation.sh](https://github.com/aws-solutions-library-samples/guidance-for-aws-deepracer-event-management/blob/main/website/public/car_activation.sh))
 #### [Multi-User Mode](multi-user-mode) (MUM)
