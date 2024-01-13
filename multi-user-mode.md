@@ -3,3 +3,53 @@ To make it easier to use DREM when running events for a single customer DREM nee
 This will mean that racers won’t need to create an account in DREM prior to racing their models. The sponsoring account has access to the S3 bucket containing all of the models.
 
 The required information can be accessed through a single API call
+
+### Request
+
+```json
+{
+  "MaxResults":100,
+  "ModelType":"REINFORCEMENT_LEARNING",
+  "SortBy":"CREATION_TIME",
+  "SortOrder":"DESCENDING"
+}
+```
+
+### Response
+
+```json
+{
+  "Models":[
+    {
+      "AgentAlgorithm":"PPO",
+      "AgentNetwork":"SIX_LAYER_DOUBLE_HEAD_OUTPUT",
+      "CarArn":"arn:aws:deepracer:<region>:<account number>:car/fPC6u0y1R8OZy6bEf7mr6Q",
+      "CarConfiguration":{
+        "ActionSpace":{
+          "ActionSpaceType":"DISCRETE",
+          "MaximumSpeed":4,
+          "MaximumSteeringAngle":30,
+          "SpeedGranularity":2,
+          "SteeringGranularity":5
+        },
+        "NeuralNetwork":"DEEP_CONVOLUTIONAL_NETWORK_SHALLOW",
+        "Sensors":[
+          "FRONT_FACING_CAMERA"
+        ]
+      },
+      "CreatedByAlias":"Alias",
+      "CreatedInDataAccount":true,
+      "CreationTime":1704226115586,
+      "ModelArn":"arn:aws:deepracer:<region>:<account number>:model/reinforcement_learning/05a658c3-f89e-4481-9697-783bc4dbfc20",
+      "ModelArtifactS3Location":"s3://...../model.tar.gz",
+      "ModelFramework":"TENSOR_FLOW",
+      "ModelName":"model",
+      "ModelPackagingComplete":false,
+      "ModelSizeInGb":0.34985216800123453,
+      "Status":"READY",
+      "WasImported":false,
+      "WasMigrated":false
+    }
+  ]
+}
+```
