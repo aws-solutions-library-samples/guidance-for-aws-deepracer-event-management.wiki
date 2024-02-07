@@ -60,3 +60,5 @@ ListModels
   "NextToken":"<next token>"
 }
 ```
+
+To enable this to work with DREM the current user model relation of user = racer needs to be changed to enable racers to exist without the need for a cognito account
