@@ -1,0 +1,1 @@
+Migrate from using SSM on devices to using AWS GreenGrass allowing SSM and CloudWatch agents to be installed
