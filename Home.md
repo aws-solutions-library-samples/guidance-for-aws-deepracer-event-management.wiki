@@ -12,6 +12,7 @@ Ideas and thoughts that haven't yet made it into issues or aren't formed enough 
 * [Amazon CloudWatch](amazon-cloudwatch)
 * [AWS SSM Documents](aws-ssm-documents) to keep making DREM modifications to the cars (rather than [car_activation.sh](https://github.com/aws-solutions-library-samples/guidance-for-aws-deepracer-event-management/blob/main/website/public/car_activation.sh))
 * [Multi-User Mode](multi-user-mode) (MUM)
+* [CSAT](CSAT)
 
 ## Features
 
