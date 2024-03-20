@@ -13,8 +13,9 @@ Ideas and thoughts that haven't yet made it into issues or aren't formed enough 
 #### [AWS SSM Documents](aws-ssm-documents) to keep making DREM modifications to the cars (rather than [car_activation.sh](https://github.com/aws-solutions-library-samples/guidance-for-aws-deepracer-event-management/blob/main/website/public/car_activation.sh))
 #### [Multi-User Mode](multi-user-mode) (MUM)
 
-## Features
+## Features
 
 Copied over from original DREM Wiki
 
-#### [User onboarding](user-onboarding)
+#### [User onboarding](User-onboarding)
+#### [Timekeeper, leaderboard & streaming overlays](Timekeeper)
